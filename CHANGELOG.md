@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.4.0](https://github.com/cloudhippie/actions-runner/compare/v1.3.0...v1.4.0) (2026-12-07)
+
+* add betterleaks executable and commit hook ([ce1440a](https://github.com/cloudhippie/actions-runner/commit/ce1440a2d4ffb291f1a96a1c2604d8b1400d08d9))
+* use correct website for readme link ([09e337a](https://github.com/cloudhippie/actions-runner/commit/09e337a9c67c139ec92293215467b9c19a4efd4a))
+
+### Dependencies
+
+* **minor:** update dependency cli/cli to v2.106.0 ([#12](https://github.com/cloudhippie/actions-runner/issues/12)) ([8582676](https://github.com/cloudhippie/actions-runner/commit/8582676b9e1c015d0def744494ba75bf63ee690e))
+* **mise:** update dependency prek to v0.5.12 ([#13](https://github.com/cloudhippie/actions-runner/issues/13)) ([67c650d](https://github.com/cloudhippie/actions-runner/commit/67c650dd017e827b9cd7e63885ee8308db719848))
+
 ## [1.3.0](https://github.com/cloudhippie/actions-runner/compare/v1.2.0...v1.3.0) (2026-11-23)
 
 ### Dependencies

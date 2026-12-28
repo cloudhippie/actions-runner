@@ -17,7 +17,7 @@ RUN apt update -y && \
 ENV GH_VERSION=2.106.0
 
 # renovate: datasource=github-releases depName=itchyny/gojq
-ENV JQ_VERSION=0.12.20
+ENV JQ_VERSION=0.12.21
 
 ARG TARGETARCH
 RUN case "${TARGETARCH}" in \
